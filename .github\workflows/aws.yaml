@@ -1,3 +1,4 @@
+#Ci Cd pipeline for deploying application docker image to EC2 instance
 name: Deploy Application Docker Image to EC2 instance
 
 on:
